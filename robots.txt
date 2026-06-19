@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mvb892.github.io/web-500lotto-com-3/sitemap.xml
